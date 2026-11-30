@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WildGuard | Protect Wildlife</title>
+    <link rel="icon" type="image/png" href="images/Wildlife.png">
+    <link rel="stylesheet" href="helllo.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <header>
+        <div class="green-banner">
+        <img src="images/Wildlife.png" alt="WildGuard logo">
+        </div>
+
+
+        <div class="logo">WILDGUARD</div>
+
+        <div class="languages">
+    <details class="language-dropdown">
+        <summary id="current-language">
+            <img src="https://flagcdn.com/w20/gb.png" alt="UK">
+            🇬🇧 EN
+            <span>⌄</span>
+        </summary>
+
+        <div class="language-options">
+            <button onclick="selectLanguage('en', '🇬🇧 EN')">
+                <img src="https://flagcdn.com/w20/gb.png" alt="UK">
+                🇬🇧 English
+            </button>
+
+            <button onclick="selectLanguage('mk', '🇲🇰 MK')">
+                <img src="https://flagcdn.com/w20/mk.png" alt="North Macedonia">
+                🇲🇰 Македонски
+            </button>
+
+            <button onclick="selectLanguage('de', '🇩🇪 DE')">
+                <img src="https://flagcdn.com/w20/de.png" alt="Germany">
+                🇩🇪 Deutsch
+            </button>
+
+            <button onclick="selectLanguage('sq', '🇦🇱 SQ')">
+                <img src="https://flagcdn.com/w20/al.png" alt="Albania">
+                🇦🇱 Shqip
+            </button>
+        </div>
+    </details>
+</div>
+
+        <nav>
+            <a href="#animals" id="ani" data-i18n="navAnimals">Animals</a>
+            <a href="#how" id="hiw" data-i18n="navHow">How it works</a>
+            <a href="#mission" id="ourmis" data-i18n="navMission">Our mission</a>
+        </nav>
+
+        <div class="an">
+            <img class="tiger" src="images/tiger.webp" alt="Tiger">
+            <img class="redpanda" src="images/Red Panda on a Branch.avif" alt="Red panda">
+            <img class="turtle" src="images/sea-turtle.jpg" alt="Turtle">
+            <img class="rhinoceros" src="images/45d90.jpeg" alt="Rhinoceros">
+        </div>
+
+        <a href="#animals" class="nav-button" id="EC" data-i18n="explore">
+            Explore Our Animal Cards
+        </a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="subtitle" data-i18n="slogan">
+                COLLECT. DISCOVER. PROTECT.
+            </p>
+
+            <h1 class="differ">
+                <span data-i18n="everyCard">Every Card</span><br>
+                <span data-i18n="makes">Makes a</span>
+                <span data-i18n="difference">Difference.</span>
+            </h1>
+
+            <p class="text3" data-i18n="intro">
+                Discover amazing animals, collect your virtual
+                wildlife cards and help protect the places
+                they call home.
+            </p>
+
+            <h1 class="text2" data-i18n="endangeredTitle">
+                Why Are Animals Becoming Endangered and What Are the Consequences?
+            </h1>
+
+            <div class="text1">
+                <p data-i18n="cause1">
+                    Animals are becoming endangered for many reasons,
+                    most of which are caused by human activities.
+                    One of the biggest threats is habitat destruction.
+                    Forests are cut down, rivers are polluted, and
+                    natural environments are replaced by cities,
+                    roads, and farms. As a result, animals lose their
+                    homes and struggle to find food, water, and safe
+                    places to reproduce.
+                </p>
+
+                <p data-i18n="cause2">
+                    Another major cause is climate change, which
+                    affects temperatures, weather patterns, oceans,
+                    and natural habitats. Some animals cannot adapt
+                    quickly enough to these changes. Pollution is
+                    also a serious problem because plastic waste,
+                    chemicals, and other harmful materials contaminate
+                    the environment and can poison wildlife. In addition,
+                    illegal hunting, poaching, and overfishing reduce
+                    animal populations, sometimes pushing entire
+                    species towards extinction.
+                </p>
+            </div>
+
+            <img class="bio" src="images/biodiversity.png" alt="Biodiversity">
+
+            <div class="text1">
+                <p data-i18n="consequence1">
+                    The consequences of animal endangerment are
+                    extremely serious. When a species disappears,
+                    it can disturb the balance of the entire ecosystem.
+                    Every animal has an important role in nature.
+                    For example, bees pollinate plants, predators
+                    control the populations of other animals, and
+                    many species help spread seeds. If one species
+                    disappears, other plants and animals may also
+                    be affected, creating a chain reaction throughout
+                    the ecosystem.
+                </p>
+
+                <p data-i18n="consequence2">
+                    Furthermore, biodiversity decreases, making
+                    ecosystems weaker and less able to survive
+                    environmental changes. The loss of animals can
+                    also affect humans because we depend on healthy
+                    ecosystems for food, clean water, medicine,
+                    and other natural resources.
+                </p>
+
+                <p data-i18n="consequence3">
+                    Protecting endangered animals means protecting
+                    the future of our planet. Every species matters,
+                    and losing even one can have consequences that
+                    affect the entire natural world. If we do not
+                    take action today, future generations may only
+                    be able to learn about some animals through
+                    pictures and books.
+                </p>
+            </div>
+
+            <a href="#animals" class="main-button" data-i18n="discover">
+                Discover Animals buddies →
+            </a>
+
+        </div>
+    </section>
+
+    <section class="animals" id="animals">
+        <p class="subtitle" data-i18n="companion">
+            MEET YOUR NEXT COMPANION
+        </p>
+
+        <h2 class="cywf" data-i18n="collect">
+            Collect Your Wild Friends
+        </h2>
+
+        <div class="animal-container">
+
+    <!-- MILKA -->
+    <div class="animal-card panda">
+        <div class="animal-info">
+            <h2 class="names">Milka</h2>
+            <h4 class="animales">Red Panda</h4>
+            <p class="Endangered">Asia • Endangered</p>
+            <h4 class="price">€4.00</h4>
+            <button class="getCard">Get Card</button>
+        </div>
+
+        <div class="animal-image">
+            <img src="images/redpanda.png" alt="Red Panda">
+        </div>
+    </div>
+
+    <!-- BLASKO -->
+    <div class="animal-card turtle">
+        <div class="animal-info">
+            <h2 class="names">Blasko</h2>
+            <h4 class="animales">Sea Turtle</h4>
+            <p class="Endangered">Oceans • Endangered</p>
+            <h4 class="price">€4.00</h4>
+            <button class="getCard">Get Card</button>
+        </div>
+
+        <div class="animal-image">
+            <img src="images/tuuurtle.png" alt="Sea Turtle">
+        </div>
+    </div>
+
+    <!-- BOJANA -->
+    <div class="animal-card rhino">
+        <div class="animal-info">
+            <h2 class="names">Bojana</h2>
+            <h4 class="animales">Javan Rhinoceros</h4>
+            <p class="Endangered">Indonesia • Endangered</p>
+            <h4 class="price">€4.00</h4>
+            <button class="getCard">Get Card</button>
+        </div>
+
+        <div class="animal-image">
+            <img src="images/rhino.png" alt="Javan Rhinoceros">
+        </div>
+    </div>
+
+    <!-- VITOMIR -->
+    <div class="animal-card leopard">
+        <div class="animal-info">
+            <h2 class="names">Vitomir</h2>
+            <h4 class="animales">Amur Leopard</h4>
+            <p class="Endangered">Asia • Endangered</p>
+            <h4 class="price">€4.00</h4>
+            <button class="getCard">Get Card</button>
+        </div>
+
+        <div class="animal-image">
+            <img src="images/leopard.png" alt="Amur Leopard">
+        </div>
+    </div>
+
+</div>
+    </section>
+
+    
+    <section class="how" id="how">
+        <p class="subtitle" data-i18n="threeSteps">THREE SIMPLE STEPS</p>
+
+        <h2 data-i18n="howTitle">How Does It Work?</h2>
+
+        <div class="steps">
+
+            <div>
+                <h3 data-i18n="step1Title">01. Buy a Card</h3>
+                <p data-i18n="step1Text">
+                    Choose your favourite animal and get its
+                    collectible physical card.
+                </p>
+            </div>
+
+            <div>
+                <h3 data-i18n="step2Title">02. Scan the QR Code</h3>
+                <p data-i18n="step2Text">
+                    Scan the unique QR code on your card
+                    to unlock your virtual animal.
+                </p>
+            </div>
+
+            <div>
+                <h3 data-i18n="step3Title">03. Protect Nature</h3>
+                <p data-i18n="step3Text">
+                    Every purchase contributes to protecting
+                    animal habitats and wildlife.
+                </p>
+
+    <section class="mission" id="mission">
+        <h2 class="differ" data-i18n="missionTitle">
+            Small Cards. Big Impact.
+        </h2>
+
+        <p data-i18n="missionText">
+            We believe that protecting wildlife starts with
+            small actions. Every card purchased helps support
+            the protection and preservation of natural habitats.
+        </p>
+
+        <a href="#animals" class="main-button" data-i18n="join">
+            Join the Mission
+        </a>
+    </section>
+    
+
+    <footer>
+        <h3>🌿 WILDGUARD</h3>
+        <p data-i18n="footerSlogan">
+            Collect wildlife. Protect the future.
+        </p>
+        <p>© 2026 pervini. All rights reserved.</p>
+    </footer>
+
+    <script src="hello.js"></script>
+
+</body>
+</html>
