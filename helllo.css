@@ -1,0 +1,414 @@
+@font-face {
+    font-family: 'Super Childish';
+    src: url('fonts/Super Childish.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media (max-width: 768px) {
+
+    .logo {
+        font-size: 65px;
+    }
+
+    .animal-container {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    position: relative;
+}
+
+.logo {
+    font-size: 300px;
+    font-weight: bold;
+    text-align: center;
+
+    background-image: url(images/nature1.jpg) ;
+    background-size: cover;
+    background-position: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+        font-weight: 400;
+}
+.green-banner {
+    background-color: rgb(75, 124, 0);
+    width: 100%;
+    height: 170px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green-banner img {
+    height: 160px;
+    width: 160px;
+    object-fit: contain;
+}
+
+nav {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    gap: 25px;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    display: flex;
+}
+
+
+#ani {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 3px solid green;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+#ani:hover{
+    background-color: rgb(229, 255, 217);
+    color: rgb(30, 106, 18);
+    border:3px solid rgb(0, 61, 0);
+    transform: translateY(-2px);
+}
+
+#hiw {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 3px solid green;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+#hiw:hover{
+    background-color: rgb(229, 255, 217);
+    color: rgb(30, 106, 18);
+    border:3px solid rgb(0, 61, 0);
+    transform: translateY(-2px);
+}
+
+#ourmis {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 3px solid green;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+#ourmis:hover{
+    background-color: rgb(229, 255, 217);
+    color: rgb(30, 106, 18);
+    border:3px solid rgb(0, 61, 0);
+    transform: translateY(-2px);
+}
+.an {
+    padding: 15px;
+}
+.tiger {
+    border-radius: 20px;
+    height: 350px;
+}
+
+.redpanda {
+    border-radius: 20px;
+    height: 350px;
+}
+
+.turtle {
+    border-radius: 20px;
+    height: 350px;
+}
+
+.rhinoceros {
+    border-radius: 20px;
+    height: 350px;
+    width: 360px;
+}
+
+#EC {
+    font-size: 40px;
+    color: rgb(30, 106, 18);
+    font-family: fantasy;
+    text-decoration:wavy;
+    padding-top: 20px;
+    font-weight: 500;
+}
+
+#EC:hover {
+    color:#a5c96b; ;
+}
+
+.subtitle {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(75, 124, 0);
+    color: white;
+    padding: 30px;
+    margin-top: 40px;
+    font-size: larger;
+}
+
+.text1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    padding-right: 20px;
+}
+
+.text2 {
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.bio {
+     width: 350px;
+    float: right;
+    margin: 0 0 15px 25px;
+    border-radius: 15px;
+}
+
+.differ {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    text-decoration: underline;
+    text-decoration-color: darkgreen;
+}
+
+.text3 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.home6 {
+    color: green;
+    text-decoration:underline;
+}
+
+.main-button {
+    color: rgb(255, 255, 255);
+    background-color: green;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.main-button:hover{
+    background-color: rgb(3, 87, 3);
+}
+
+.cywf{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin:40px;
+    font-size: 40px;
+}
+
+.animal-image-turtlee {
+    float: right;
+}
+
+.how {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.mission {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+footer {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.monkey {
+    float: right;
+    width: 300px;
+}
+
+
+.languages {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    z-index: 1000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.language-dropdown {
+    position: relative;
+}
+
+.language-dropdown summary {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+}
+
+.language-dropdown summary span {
+    margin-left: 8px;
+}
+
+.language-options {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background: white;
+    border: 1px solid darkgreen;
+    border-radius: 12px;
+    min-width: 160px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.language-options button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: white;
+    color: darkgreen;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.language-options button:hover {
+    background-color: #a5c96b;
+}
+.animal-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 20px;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+.animal-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 280px;
+    padding: 25px;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px);
+}
+
+.animal-info {
+    position: relative;
+    z-index: 2;
+    width: 55%;
+}
+
+.names {
+    font-size: 70px;
+    font-weight: 700;
+    font-family: 'Super Childish', sans-serif;
+    margin-bottom: 5px;
+}
+
+.animales {
+    margin-top: 1px;
+    font-size: 20px;
+}
+
+.Endangered {
+    font-size: 18px;
+}
+
+.price {
+    font-size: 24px;
+}
+
+.animal-image {
+    width: 45%;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.animal-image img {
+    width: 150%;
+    height: 150%;
+    object-fit: contain;
+}
+
+.panda {
+    background-color: #FFD9C9;
+}
+
+.turtle {
+    background-color: #D5E9FF;
+}
+
+.rhino {
+    background-color: #FFE5A8;
+}
+
+.leopard {
+    background-color: #DDE8D2;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+    .animal-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.getCard {
+    background-color: rgba(0, 0, 0, 0.174);
+    color: rgb(255, 255, 255);
+    border: 3px solid rgba(0, 0, 0, 0.39);
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.getCard:hover{
+    background-color: rgba(255, 255, 255, 0.459);
+    color: rgb(0, 0, 0);
+    border:3px solid rgb(0, 0, 0);
+    transform: translateY(-2px);
+}
